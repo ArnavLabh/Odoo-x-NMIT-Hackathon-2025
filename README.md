@@ -72,3 +72,6 @@ SynergySphere goes further — it **orchestrates collaboration intelligently** b
 We believe the best teams deserve the best tools.  
 With SynergySphere, collaboration feels **natural, proactive, and stress-free** — so teams can focus on what really matters: **building great things together**.  
 
+Arnav 
+Akash
+Sahil
